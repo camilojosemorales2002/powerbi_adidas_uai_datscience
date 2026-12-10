@@ -1,10 +1,8 @@
 <div align="center">
 
-# 📊 Power BI Portfolio
+# 👟 Adidas EE.UU. · ¿Vender más significa ganar más?
 
-### Camilo Morales · Data Science & Business Intelligence
-
-Dashboards de Power BI que convierten datos en decisiones de negocio.
+### Dashboard de Power BI · Data Science & Business Intelligence (UAI)
 
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![DAX](https://img.shields.io/badge/DAX-0078D4?style=for-the-badge)
@@ -15,36 +13,91 @@ Dashboards de Power BI que convierten datos en decisiones de negocio.
 
 ---
 
-## ☕ Starbucks · *Vender más no basta*
+> Análisis descriptivo, diagnóstico y predictivo de **9.648 ventas** (2020–2021) del Adidas US Sales Dataset (Kaggle), con IA integrada en el dashboard (detección de anomalías, forecasting, Smart Narrative y Key Influencers), pensado para la Gerencia Comercial.
 
-> ¿Crecer en tiendas sigue significando crecer en rentabilidad? Un dashboard de 9 páginas contado como una historia en cuatro actos: el éxito, la señal de alerta, la presión de costos y el veredicto del mercado.
-
-| 💰 Ingresos último trimestre | 🏪 Tiendas en el mundo | ☕ Café importado | 📉 Acción |
+| 💰 Ventas | 📈 Utilidad operativa | 🎯 Margen operativo | 👟 Unidades |
 |:---:|:---:|:---:|:---:|
-| **US$9,57 mil M** | **41.097** | **US$8,49/kg** (+170% vs. 2008) | **US$80,96** (–29% vs. máximo) |
+| **$899,9 M** | **$332,1 M** | **36,9%** | **2,49 M** |
 
-### Acto 1 · El éxito — *¿Qué tan bien le va al negocio?*
+---
 
-![Resumen ejecutivo](starbucks/1.png)
+### 1 · Portada y contexto
 
-> **Starbucks es un negocio resiliente que no ha dejado de crecer:** triplicó sus ingresos trimestrales desde 2011 y se recuperó de la pandemia en un año.
+![Portada](1.png)
 
-![Evolución financiera](starbucks/2.png)
+**¿Para quién es este dashboard y qué queremos descubrir?** Analizamos 9.648 ventas para decidir dónde invertir.
 
-**Evolución financiera** · el crecimiento es sostenido, pero la curva se aplanó desde 2023
+### 2 · Los datos y su calidad
 
-![Expansión de tiendas](starbucks/3.png)
+![Calidad de datos](2.png)
 
-**Expansión de tiendas** · de crecer con socios a crecer con tiendas propias (compras de Japón 2015 y China Este 2018): más control, más riesgo
+**¿Podemos confiar en los datos?** La IA de detección de anomalías encontró un error ×10 en 3.886 filas (40% del dataset), y 2020 solo cubre 9 estados contra 46 en 2021. El salto de $182 M a $718 M no es crecimiento real.
 
-### Acto 2 · La señal de alerta — *¿Sigue creciendo el interés del cliente?*
+### 3 · Resumen ejecutivo
 
-![Interés digital](starbucks/4.png)
+![Resumen ejecutivo](3.png)
 
-> **El interés digital tocó techo en 2021 y viene bajando.** En China nunca volvió al nivel de 2019; los picos de YouTube muestran que la marca aún reacciona a lanzamientos.
+**¿Cómo le fue a Adidas?** Ventas +378,75% y utilidad +395,33% entre enero 2020 y diciembre 2021, con márgenes sobre 36%.
 
-### Acto 3 · La presión — *¿Cuánto cuesta producir cada venta?*
+### 4 · Tendencia y futuro
 
-![Importaciones globales](starbucks/5.png)
+![Tendencia y forecast](4.png)
 
-**Importaciones
+**¿Cuándo se vende más y qué viene?** Julio y diciembre son los mejores meses; marzo y abril los más bajos. El forecast con IA proyecta ~$87 M en enero 2022 y ~$60 M en abril.
+
+### 5 · Producto
+
+![Producto](5.png)
+
+**¿Qué productos nos hacen ganar?** Men's Street Footwear lidera en ventas ($208,8 M) y margen (39,7%). Men's Athletic Footwear vende mucho pero tiene el margen más bajo (33,7%).
+
+### 6 · Retailers
+
+![Retailers](6.png)
+
+**¿Quién nos hace ganar?** West Gear vende más ($243 M), pero Sports Direct es el más rentable (40,7% vs. 35,3%).
+
+### 7 · Geografía
+
+![Geografía](7.png)
+
+**¿Dónde está el dinero?** El Oeste concentra el 30% de las ventas, pero el Sur tiene el mejor margen (42,3% vs. 33,2%).
+
+### 8 · Canal de venta + Key Influencers
+
+![Canal de venta](8.png)
+
+**¿Qué canal hace más rentable una venta?** Online vende menos, pero gana más (39,0% vs. 35,8% en tienda). Según el modelo de IA, vender Online sube el margen +8 pp.
+
+### 9 · Conclusiones
+
+![Conclusiones](9.png)
+
+**Vender más no es lo mismo que ganar más.**
+
+---
+
+## 💡 Recomendaciones a la gerencia
+
+1. 🛒 **Potenciar el canal Online:** margen de 39,0% (+3,2 pp sobre tienda física), pero solo el 27,5% de las ventas.
+2. 🗺️ **Reasignar presupuesto por margen regional:** priorizar South (42,3%) y Midwest (38,9%) y auditar costos en West.
+3. 🤝 **Renegociar con West Gear y Walmart** y replicar el modelo de Sports Direct.
+
+---
+
+## 📁 Archivos
+
+| Archivo | Descripción |
+|---|---|
+| `Adiddas dashboard final.pbix` | Dashboard de Power BI (9 páginas) |
+| `Adidas US Sales Datasets.xlsx` | Dataset original (Kaggle) |
+| `Guía Dashboard Adidas – Power BI.pdf` | Guía del dashboard página por página |
+| `1.png` … `9.png` | Capturas del dashboard |
+
+---
+
+<div align="center">
+
+*Proyecto grupal · Data Science & Business Intelligence (UAI, 2026)*
+
+</div>
